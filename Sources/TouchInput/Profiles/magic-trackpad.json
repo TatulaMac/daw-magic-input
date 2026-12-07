@@ -1,0 +1,11 @@
+{
+  "id": "magic-trackpad",
+  "name": "Magic Trackpad",
+  "kind": "trackpad",
+  "familyIDs": [129],
+  "surfaceWidth": 156.0,
+  "surfaceHeight": 110.4,
+  "reach": { "left": 0.065, "right": 0.065, "bottom": 0.09, "top": 0.09 },
+  "force": { "soft": 2, "hard": 120, "pressureStart": 30, "pressureFull": 500 },
+  "notes": "Tested: Magic Trackpad (USB-C, 2024) over Bluetooth reports family ID 129 and a 156.0 × 110.4 mm sensor (2026-12-03). Apple's outer size: 160 × 114.9 mm (support.apple.com/en-us/121932). Reach: the rim stops the finger ≈ 10 mm from the edge (bottom/top measured, left/right a guess). Other Magic Trackpad generations: family IDs not verified. Force (2026-12-05, one owner run): first-frame force of soft taps 0–14, hard taps 22–108; firm press up to ≈990. soft/hard chosen from that. Aftertouch 30 (resting finger) … 500 (firm press): a guess from the same run, light touch median 8, firm press median 655."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "built-in-trackpad",
+  "name": "Built-in Trackpad",
+  "kind": "builtInTrackpad",
+  "familyIDs": [],
+  "surfaceWidth": 160.0,
+  "surfaceHeight": 100.0,
+  "reach": { "left": 0.03, "right": 0.03, "bottom": 0.03, "top": 0.03 },
+  "force": { "soft": 2, "hard": 120, "pressureStart": 30, "pressureFull": 500 },
+  "notes": "NOT TESTED. MacBook trackpads differ by model; the size the trackpad reports is used. The fallback size and the reach (no raised rim) are guesses. Force: copied from the Magic Trackpad (Force Touch MacBooks, untested). Mechanical trackpads (MacBook Neo) report no force → the app falls back to fixed velocity."
+}

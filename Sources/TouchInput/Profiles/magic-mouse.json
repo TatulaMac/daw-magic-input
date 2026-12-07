@@ -1,0 +1,10 @@
+{
+  "id": "magic-mouse",
+  "name": "Magic Mouse",
+  "kind": "mouse",
+  "familyIDs": [],
+  "surfaceWidth": 57.1,
+  "surfaceHeight": 113.5,
+  "reach": { "left": 0.05, "right": 0.05, "bottom": 0.05, "top": 0.05 },
+  "notes": "NOT TESTED. Fallback size = Apple's outer size of Magic Mouse (USB-C, 2024): 57.1 × 113.5 mm (support.apple.com/en-us/121931); the touch area is smaller. When the mouse is connected, the size it reports is used instead. Family ID and reach are unknown (reach is a guess)."
+}

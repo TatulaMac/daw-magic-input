@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+*.xcodeproj/
+xcuserdata/
+DerivedData/
+.DS_Store
+/dist/
+/Spikes/logs/
+/Spikes/M0Touch/Sources/m0-touch/BuildStamp.swift
+/backups/
+CLAUDE.md
